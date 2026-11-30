@@ -17,7 +17,9 @@ El usuario solicitó completar el proyecto hoy, autorizó usar la conexión de M
 - [x] npm run check y npm test: 3 pruebas correctas.
 - [x] npm run test:integration: flujo MySQL correcto, con limpieza de registros de prueba.
 - [x] Navegador: búsqueda, pantalla de acceso privado y ancho móvil de 390 px sin desbordamiento.
-- [ ] Subir esta versión a GitHub y verificar publicación final de Vercel.
+- [x] Versión subida a GitHub y publicada manualmente en Vercel.
+- [x] Producción verificada: MySQL conectado, 34 productos, 4 categorías, login/logout correctos, cookie Secure/HttpOnly y bloqueo de escrituras anónimas.
+- [x] .env y archivo privado de acceso no accesibles por HTTP (404).
 
 ## Comprobaciones MySQL
 
@@ -38,3 +40,9 @@ Nombre y teléfono del encargado para la entrega, WhatsApp comercial público, d
 Publicación manual elegida por el usuario. No instalar integración automática GitHub/Vercel. Las credenciales de conexión están en .env local y se guardan como secretos en Vercel; el acceso inicial del administrador está en .private/ACCESO-ADMIN.txt (excluido de Git y del despliegue).
 
 La captura más reciente muestra entrega el 1 de diciembre de 2026 a las 08:00 (America/Mexico_City), reemplazando la fecha anterior del 2 de diciembre.
+
+## Publicación verificada
+
+Despliegue: https://fruteria-super-sega-qhtzpt2f6-edwinsinaisegovianogarcia-3649.vercel.app
+Alias principal: https://fruteria-super-sega.vercel.app/
+La publicación se completó con la CLI oficial 48.12.1 después de cancelar el intento detenido de la CLI 68.
