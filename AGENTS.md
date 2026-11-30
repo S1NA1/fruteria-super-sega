@@ -1,9 +1,9 @@
 # Frutería Super SEGA
 
-Leer README.md y docs/AVANCE.md antes de trabajar. Respetar el trabajo por etapas: no implementar etapas adicionales sin solicitud del usuario. Este proyecto es independiente de SINAÍ/catalogodeproductos.
+Leer README.md y docs/AVANCE.md. El usuario autorizó completar el proyecto el 30 de noviembre de 2026, incluyendo MySQL, acceso privado, más productos y publicación manual en Vercel.
 
-Usar Node.js/Express y MySQL para el proyecto final. La etapa 1 es una demostración pública con datos ficticios, sin autenticación y sin base conectada. No confundirla con administración real. Nunca copiar credenciales, tablas o configuración de despliegue del proyecto anterior.
+El usuario indicó expresamente usar la conexión de DBeaver db_tienda_sinai. Todas las tablas de este proyecto deben llevar prefijo sega_. No modificar las tablas tb_* del catálogo anterior. Las credenciales viven en .env y en secretos de Vercel, nunca en GitHub.
 
-Colores acordados: verde, rojo y morado. Alcance: catálogo, menudeo, categorías, ofertas, disponibilidad y contacto WhatsApp. Sin pedidos, carrito, pagos, IA o sincronización SICAR.
+Colores: verde, rojo y morado. Catálogo de menudeo, categorías, ofertas, disponibilidad y contacto WhatsApp. Sin pedidos, carrito, pagos, IA ni sincronización SICAR. Los precios aproximados se marcan como referencia hasta que el negocio los confirme.
 
-Ejecutar npm run check y npm test ante cambios de código. Al terminar la etapa, actualizar docs/AVANCE.md con pruebas, enlaces y pendientes.
+Ejecutar npm run check, npm test y las pruebas MySQL de integración ante cambios de código. Guardar avances y limitaciones reales en docs/AVANCE.md. Publicación manual en Vercel: el usuario rechazó instalar la aplicación de GitHub/Vercel.

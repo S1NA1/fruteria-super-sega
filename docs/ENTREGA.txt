@@ -1,0 +1,20 @@
+PROYECTO FINAL — FRUTERÍA SUPER SEGA
+
+Aplicación: https://fruteria-super-sega.vercel.app/
+Repositorio: https://github.com/S1NA1/fruteria-super-sega
+Administración: https://fruteria-super-sega.vercel.app/admin/
+
+Descripción: catálogo de frutas, verduras, chiles y hierbas con consulta de precios y ofertas. Administración privada de productos, categorías, imágenes e información del negocio.
+
+Tecnologías: Node.js, API REST con ExpressJS, MySQL y mysql2. Interfaz HTML, CSS y JavaScript. Aplicación alojada en Vercel; MySQL en Railway.
+
+Se incluyen 34 productos con precios aproximados marcados como referencia. El encargado puede actualizar y confirmar los precios.
+
+DATOS QUE DEBE COMPLETAR EL ALUMNO ANTES DE ENVIAR:
+Nombre del alumno o integrantes (máximo 3): [completar]
+Nombre del encargado: [completar con el dato real]
+Teléfono o WhatsApp del encargado: [completar con autorización]
+Evaluación o validación del negocio: [coordinar con el encargado y el profesor]
+
+No adjuntar contraseñas, .env ni archivos de acceso privado a una entrega pública.
+Fecha mostrada en la captura más reciente: 1 de diciembre de 2026, 08:00, hora de México.

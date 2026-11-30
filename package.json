@@ -1,18 +1,21 @@
 {
   "name": "fruteria-super-sega",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "private": true,
   "type": "module",
   "engines": {
     "node": "24.x"
   },
   "scripts": {
-    "dev": "node --watch src/local.js",
-    "start": "node src/local.js",
-    "check": "node --check src/app.js && node --check public/app.js",
-    "test": "node --test test/*.test.js"
+    "dev": "node --env-file-if-exists=.env --watch src/local.js",
+    "start": "node --env-file-if-exists=.env src/local.js",
+    "check": "node --check src/app.js && node --check src/db.js && node --check src/validation.js && node --check public/app.js",
+    "test": "node --test test/*.test.js",
+    "db:setup": "node --env-file=.env scripts/setup-db.js",
+    "test:integration": "node --env-file=.env --test test/mysql.integration.js"
   },
   "dependencies": {
-    "express": "^5.1.0"
+    "express": "^5.1.0",
+    "mysql2": "^3.26.0"
   }
 }

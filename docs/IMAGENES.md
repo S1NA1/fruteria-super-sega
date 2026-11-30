@@ -9,3 +9,9 @@ Fotografías descargadas de Unsplash para la vista previa. No representan produc
 - Jitomate, Mockup Graphics: https://unsplash.com/photos/paOhdpqcYuY
 
 Las imágenes se almacenan localmente para evitar depender de enlaces externos en cada visita. Descargar otras fotos o sustituirlas con las del negocio requiere conservar su procedencia y permisos.
+
+## Ampliación del catálogo — 30 de noviembre de 2026
+
+Los SVG de los nuevos productos son ilustraciones con símbolos de frutas y verduras, identificadas como ilustraciones; no son fotografías del negocio. El administrador puede sustituirlas por fotos propias desde el panel.
+
+Los precios iniciales son estimaciones para la presentación solicitadas por el usuario, no cotizaciones del negocio ni precios garantizados. Se consultaron como contexto los catálogos públicos de [Walmart](https://www.walmart.com.mx/content/4020003_4030054) y [Soriana](https://www.soriana.com/frutas-y-verduras/); cambian por tienda, región y fecha. Cada producto se marca como precio de referencia hasta su confirmación por Super SEGA.

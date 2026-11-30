@@ -1,63 +1,101 @@
 # Frutería Super SEGA
 
-Proyecto final: catálogo público para un negocio real, con futura administración privada. Colores acordados: **verde, rojo y morado**.
+Catálogo web para un negocio real, con administración privada. Proyecto final desarrollado con **Node.js, Express 5, MySQL y mysql2**; interfaz adaptable en HTML, CSS y JavaScript. Colores: verde, rojo y morado.
 
-## Estado: etapa 1 — vista previa
+## Enlaces
 
-La primera entrega permite revisar el diseño, navegar el catálogo, buscar, filtrar por categoría/oferta y abrir fichas. El panel `/admin/` permite simular altas, modificaciones, borrados, categorías y ofertas. **No es un panel seguro ni funcional de producción:** usa datos ficticios y conserva cambios únicamente en `sessionStorage` de la pestaña. No introducir datos personales o contraseñas. Los precios no pertenecen al negocio.
+- Aplicación: https://fruteria-super-sega.vercel.app/
+- Administración: https://fruteria-super-sega.vercel.app/admin/
+- GitHub: https://github.com/S1NA1/fruteria-super-sega
 
-Servidor Node.js con Express 5, interfaz HTML/CSS/JavaScript. La API REST inicial sirve datos de demostración. **MySQL y la autenticación no están implementados todavía.** Se implementan en la etapa 2, antes de presentar el proyecto como terminado.
+## Funcionalidad
 
-## Enlaces y publicación
+Catálogo público con 34 productos iniciales, búsqueda sin acentos, cuatro categorías, ofertas, ordenamiento por precio o nombre y fichas. Los precios aproximados solicitados para la entrega se muestran como **precios de referencia**. El administrador puede confirmar el precio real de cada producto.
 
-- Catálogo: https://fruteria-super-sega.vercel.app/
-- Panel de demostración: https://fruteria-super-sega.vercel.app/admin/
-- Repositorio: https://github.com/S1NA1/fruteria-super-sega
+El administrador inicia sesión y puede agregar, modificar o borrar productos y categorías; actualizar precio, oferta, unidad y disponibilidad; subir fotografías JPG/PNG/WebP de hasta 1 MB; modificar WhatsApp comercial, dirección y horario; cambiar su contraseña y cerrar sesión. Los cambios persisten en MySQL y se reflejan para todos los visitantes.
 
-La publicación en Vercel es **manual**, por decisión del usuario. Subir un commit a GitHub no publica automáticamente la aplicación. No instalar la integración de GitHub/Vercel sin una nueva autorización. Para publicar una etapa terminada, desde este proyecto y con la cuenta autorizada de Vercel:
+El catálogo permite consultar por WhatsApp cuando el encargado configura un número comercial. No recibe pedidos ni pagos. No integra SICAR ni maneja cuatro niveles de precios.
 
-```bash
-vercel deploy --prod
-```
+## Base de datos
 
-No versionar `.env.local` ni `.vercel/`. Esta vista previa no tiene credenciales MySQL.
+El 30 de noviembre el usuario indicó usar la conexión abierta en DBeaver. Se usa esa base alojada en Railway con **tablas separadas `sega_*`**. Las tablas `tb_*` del proyecto anterior se conservan intactas.
 
-## Ejecutar
+El esquema está en `database/schema.sql`: categorías, productos, negocio, administradores, sesiones, intentos de acceso e imágenes. `database/catalogo-inicial.json` contiene solo productos de referencia, sin contraseñas ni datos personales.
 
-Node.js 24:
+## Ejecutar localmente
+
+Requiere Node.js 24 y una base MySQL disponible:
 
 ```bash
 npm ci
-npm run dev
+cp .env.example .env
+# Completar .env de forma privada con el acceso MySQL.
+# Definir ADMIN_USER y ADMIN_PASSWORD (mínimo 12 caracteres).
+npm run db:setup
+# Opcional, solo en un catálogo vacío:
+node --env-file=.env scripts/seed-catalog.js
+npm start
 ```
 
-Catálogo: http://127.0.0.1:4320/ · Panel de demostración: http://127.0.0.1:4320/admin/
+Catálogo local: http://127.0.0.1:4320/ · Administración: http://127.0.0.1:4320/admin/
+
+`db:setup` crea tablas si no existen y crea el administrador únicamente cuando no existe ninguno. Nunca restablece una contraseña existente. La carga inicial se niega a sobrescribir un catálogo con productos.
+
+## Configuración privada
+
+- `DB_HOST`, `DB_PORT`, `DB_USER`, `DB_PASSWORD`, `DB_NAME`: conexión MySQL.
+- `DB_SSL` y opcionalmente `DB_SSL_CA`: TLS con validación de certificado cuando el servidor lo soporta.
+- `ADMIN_USER`, `ADMIN_PASSWORD`: creación inicial local, no se requieren en Vercel.
+- `PUBLIC_URL`: origen público permitido para las escrituras en producción.
+- `PORT`: puerto local, 4320 por defecto.
+
+`.env`, `.env.local`, `.private/` y `.vercel/` están excluidos de Git. El acceso inicial del administrador se entrega mediante un archivo local privado. No adjuntarlo públicamente al proyecto ni a GitHub.
+
+## Protección
+
+Contraseñas con scrypt y sal aleatoria; sesiones opacas almacenadas como hash en MySQL; cookie HttpOnly, SameSite=Strict y Secure en producción; caducidad de 12 horas; comprobación de origen y token CSRF en escrituras; límite de intentos de login persistente; consultas parametrizadas; validaciones del servidor; protección de categorías referenciadas; validación de tamaño y formato de imágenes. Cambiar contraseña invalida todas las sesiones.
+
+## API REST
+
+| Método | Ruta | Acceso |
+|---|---|---|
+| GET | `/api/health` | Público; comprueba MySQL |
+| GET | `/api/catalogo` | Público; productos, categorías, negocio |
+| GET | `/api/imagenes/:id` | Público; imagen del producto |
+| POST | `/api/auth/login` | Público; usuario y contraseña |
+| GET | `/api/auth/session` | Sesión; usuario y token CSRF |
+| POST | `/api/auth/logout` | Sesión y CSRF |
+| POST | `/api/auth/password` | Sesión, CSRF y contraseña actual |
+| POST | `/api/productos`, `/api/categorias`, `/api/imagenes` | Administrador y CSRF |
+| PUT | `/api/productos/:id`, `/api/categorias/:id`, `/api/negocio` | Administrador y CSRF |
+| DELETE | `/api/productos/:id`, `/api/categorias/:id` | Administrador y CSRF |
+
+## Pruebas
 
 ```bash
 npm run check
 npm test
+npm run test:integration
 ```
 
-## Alcance acordado
+Las pruebas de integración necesitan `.env` y las credenciales del administrador. Crean y eliminan registros propios `QA`, comprueban CRUD, persistencia al reconectar, imágenes, restricciones y sesiones. No deben ejecutarse con cambios simultáneos sobre esos registros temporales.
 
-- Catálogo con imagen, nombre, categoría, precio de menudeo, unidad, disponibilidad y oferta opcional.
-- Administración de productos, categorías, precios y ofertas.
-- Ubicación, horario y contacto por WhatsApp; pendientes de confirmar con el encargado.
-- MySQL y API REST con Node.js/Express en la siguiente etapa.
-- GitHub y Vercel desde la primera etapa.
+## Publicación manual
 
-Fuera de alcance: pedidos, carrito, pagos, cuentas de clientes, IA, cuatro niveles de precio e integración con SICAR. Los precios se actualizarán manualmente en esta aplicación.
+La aplicación de integración automática de Vercel/GitHub no se instaló por decisión del usuario. Cada actualización se guarda en GitHub y se publica manualmente:
 
-## API de esta etapa
+```bash
+git status
+git add .
+git commit -m "Actualizar catálogo Super SEGA"
+git push origin main
+vercel deploy --prod
+```
 
-- `GET /api/health`: indica etapa 1 y base no conectada.
-- `GET /api/catalogo`: productos, categorías y negocio ficticios con `preview: true`.
-- Ninguna ruta acepta modificaciones de datos en el servidor.
+Configurar las variables de producción en el proyecto **fruteria-super-sega** de Vercel; MySQL permanece en Railway. Nunca subir el archivo `.env` al repositorio.
 
-## Continuación
+## Entrega y negocio
 
-Leer `docs/AVANCE.md` y `docs/MODELO-DATOS.md` al retomar. Detenerse al completar la etapa autorizada. Mantener este proyecto separado de `catalogodeproductos` (SINAÍ); no reutilizar sus credenciales, base, identidad de despliegue ni repositorio.
+Consultar `docs/ENTREGA.txt`, `docs/MANUAL.md` y `docs/AVANCE.md`. El teléfono/nombre del encargado y la evaluación por el negocio deben ser reales y aportados por el responsable; el programa no puede sustituir esa evaluación. No se han inventado dirección, horario ni teléfono.
 
-## Imágenes
-
-Fotografías de referencia descargadas de Unsplash; fuentes en `docs/IMAGENES.md`. Sustituirlas por fotos del negocio si el encargado las proporciona. El símbolo y la marca tipográfica son una propuesta provisional, no el logotipo oficial.
+Fotografías e ilustraciones de referencia: `docs/IMAGENES.md`. El logotipo es una propuesta del proyecto, no una marca oficial proporcionada por el negocio.
