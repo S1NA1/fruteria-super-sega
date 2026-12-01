@@ -46,3 +46,7 @@ La captura más reciente muestra entrega el 1 de diciembre de 2026 a las 08:00 (
 Despliegue: https://fruteria-super-sega-qhtzpt2f6-edwinsinaisegovianogarcia-3649.vercel.app
 Alias principal: https://fruteria-super-sega.vercel.app/
 La publicación se completó con la CLI oficial 48.12.1 después de cancelar el intento detenido de la CLI 68.
+
+## Fotografías — actualización
+
+Se asignaron fotos reales a los 104 productos. MySQL confirmó 104/104 rutas bajo `fotos/`. Son 81 fotografías verificadas de Wikimedia Commons, con página pública de créditos en `/fotos.html`. Algunas variantes comparten foto representativa; el chile puya utiliza foto de conjunto de chiles secos. `npm run check` y `npm test` correctos. Pendiente: comprobar el despliegue final tras publicarlo.

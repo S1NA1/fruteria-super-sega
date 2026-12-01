@@ -5,7 +5,7 @@
     "unit": "kg",
     "price": 65,
     "offerPrice": 49.9,
-    "image": "fresas.jpg",
+    "image": "fotos/fresa.jpg",
     "available": true,
     "priceConfirmed": false,
     "description": "Fresa para tus comidas y recetas. Venta por kg. Consulta su disponibilidad."
@@ -16,7 +16,7 @@
     "unit": "kg",
     "price": 79.9,
     "offerPrice": null,
-    "image": "aguacate.jpg",
+    "image": "fotos/aguacate.jpg",
     "available": true,
     "priceConfirmed": false,
     "description": "Aguacate Hass para tus comidas y recetas. Venta por kg. Consulta su disponibilidad."
@@ -27,7 +27,7 @@
     "unit": "kg",
     "price": 29.9,
     "offerPrice": 24.9,
-    "image": "platano.jpg",
+    "image": "fotos/platano.jpg",
     "available": true,
     "priceConfirmed": false,
     "description": "Plátano para tus comidas y recetas. Venta por kg. Consulta su disponibilidad."
@@ -38,7 +38,7 @@
     "unit": "kg",
     "price": 32.9,
     "offerPrice": null,
-    "image": "jitomate.jpg",
+    "image": "fotos/jitomate.jpg",
     "available": true,
     "priceConfirmed": false,
     "description": "Jitomate saladet para tus comidas y recetas. Venta por kg. Consulta su disponibilidad."
@@ -49,7 +49,7 @@
     "unit": "kg",
     "price": 49.9,
     "offerPrice": null,
-    "image": "manzana-roja.jpg",
+    "image": "fotos/manzana-roja.jpg",
     "available": true,
     "priceConfirmed": false,
     "description": "Manzana roja para tus comidas y recetas. Venta por kg. Consulta su disponibilidad."
@@ -60,7 +60,7 @@
     "unit": "kg",
     "price": 54.9,
     "offerPrice": null,
-    "image": "manzana-verde.jpg",
+    "image": "fotos/manzana-verde.jpg",
     "available": true,
     "priceConfirmed": false,
     "description": "Manzana verde para tus comidas y recetas. Venta por kg. Consulta su disponibilidad."
@@ -71,7 +71,7 @@
     "unit": "kg",
     "price": 24.9,
     "offerPrice": 19.9,
-    "image": "naranja.jpg",
+    "image": "fotos/naranja.jpg",
     "available": true,
     "priceConfirmed": false,
     "description": "Naranja para tus comidas y recetas. Venta por kg. Consulta su disponibilidad."
@@ -82,7 +82,7 @@
     "unit": "kg",
     "price": 34.9,
     "offerPrice": null,
-    "image": "mandarina.svg",
+    "image": "fotos/mandarina.jpg",
     "available": true,
     "priceConfirmed": false,
     "description": "Mandarina para tus comidas y recetas. Venta por kg. Consulta su disponibilidad."
@@ -93,7 +93,7 @@
     "unit": "kg",
     "price": 29.9,
     "offerPrice": null,
-    "image": "limon.svg",
+    "image": "fotos/limon.jpg",
     "available": true,
     "priceConfirmed": false,
     "description": "Limón con semilla para tus comidas y recetas. Venta por kg. Consulta su disponibilidad."
@@ -104,7 +104,7 @@
     "unit": "kg",
     "price": 29.9,
     "offerPrice": null,
-    "image": "pina.svg",
+    "image": "fotos/pina.jpg",
     "available": true,
     "priceConfirmed": false,
     "description": "Piña para tus comidas y recetas. Venta por kg. Consulta su disponibilidad."
@@ -115,7 +115,7 @@
     "unit": "kg",
     "price": 16.9,
     "offerPrice": null,
-    "image": "sandia.svg",
+    "image": "fotos/sandia.jpg",
     "available": true,
     "priceConfirmed": false,
     "description": "Sandía para tus comidas y recetas. Venta por kg. Consulta su disponibilidad."
@@ -126,7 +126,7 @@
     "unit": "kg",
     "price": 27.9,
     "offerPrice": null,
-    "image": "melon.svg",
+    "image": "fotos/melon.jpg",
     "available": true,
     "priceConfirmed": false,
     "description": "Melón para tus comidas y recetas. Venta por kg. Consulta su disponibilidad."
@@ -137,7 +137,7 @@
     "unit": "kg",
     "price": 49.9,
     "offerPrice": null,
-    "image": "mango.svg",
+    "image": "fotos/mango.jpg",
     "available": true,
     "priceConfirmed": false,
     "description": "Mango para tus comidas y recetas. Venta por kg. Consulta su disponibilidad."
@@ -148,7 +148,7 @@
     "unit": "kg",
     "price": 89.9,
     "offerPrice": null,
-    "image": "uva.svg",
+    "image": "fotos/uva.jpg",
     "available": true,
     "priceConfirmed": false,
     "description": "Uva morada para tus comidas y recetas. Venta por kg. Consulta su disponibilidad."
@@ -159,7 +159,7 @@
     "unit": "kg",
     "price": 54.9,
     "offerPrice": null,
-    "image": "pera.svg",
+    "image": "fotos/pera.jpg",
     "available": true,
     "priceConfirmed": false,
     "description": "Pera para tus comidas y recetas. Venta por kg. Consulta su disponibilidad."
@@ -170,7 +170,7 @@
     "unit": "kg",
     "price": 69.9,
     "offerPrice": null,
-    "image": "durazno.svg",
+    "image": "fotos/durazno.jpg",
     "available": true,
     "priceConfirmed": false,
     "description": "Durazno para tus comidas y recetas. Venta por kg. Consulta su disponibilidad."
@@ -181,7 +181,7 @@
     "unit": "kg",
     "price": 99.9,
     "offerPrice": null,
-    "image": "kiwi.svg",
+    "image": "fotos/kiwi.jpg",
     "available": true,
     "priceConfirmed": false,
     "description": "Kiwi para tus comidas y recetas. Venta por kg. Consulta su disponibilidad."
@@ -192,7 +192,7 @@
     "unit": "kg",
     "price": 34.9,
     "offerPrice": 29.9,
-    "image": "papa.svg",
+    "image": "fotos/papa.jpg",
     "available": true,
     "priceConfirmed": false,
     "description": "Papa blanca para tus comidas y recetas. Venta por kg. Consulta su disponibilidad."
@@ -203,7 +203,7 @@
     "unit": "kg",
     "price": 19.9,
     "offerPrice": null,
-    "image": "zanahoria.svg",
+    "image": "fotos/zanahoria.jpg",
     "available": true,
     "priceConfirmed": false,
     "description": "Zanahoria para tus comidas y recetas. Venta por kg. Consulta su disponibilidad."
@@ -214,7 +214,7 @@
     "unit": "kg",
     "price": 29.9,
     "offerPrice": null,
-    "image": "cebolla.svg",
+    "image": "fotos/cebolla-blanca.jpg",
     "available": true,
     "priceConfirmed": false,
     "description": "Cebolla blanca para tus comidas y recetas. Venta por kg. Consulta su disponibilidad."
@@ -225,7 +225,7 @@
     "unit": "kg",
     "price": 39.9,
     "offerPrice": null,
-    "image": "cebolla-morada.svg",
+    "image": "fotos/cebolla-morada.jpg",
     "available": true,
     "priceConfirmed": false,
     "description": "Cebolla morada para tus comidas y recetas. Venta por kg. Consulta su disponibilidad."
@@ -236,7 +236,7 @@
     "unit": "kg",
     "price": 24.9,
     "offerPrice": null,
-    "image": "pepino.svg",
+    "image": "fotos/pepino.jpg",
     "available": true,
     "priceConfirmed": false,
     "description": "Pepino para tus comidas y recetas. Venta por kg. Consulta su disponibilidad."
@@ -247,7 +247,7 @@
     "unit": "kg",
     "price": 49.9,
     "offerPrice": null,
-    "image": "brocoli.svg",
+    "image": "fotos/col.jpg",
     "available": true,
     "priceConfirmed": false,
     "description": "Brócoli para tus comidas y recetas. Venta por kg. Consulta su disponibilidad."
@@ -258,7 +258,7 @@
     "unit": "pieza",
     "price": 19.9,
     "offerPrice": null,
-    "image": "lechuga.svg",
+    "image": "fotos/col.jpg",
     "available": true,
     "priceConfirmed": false,
     "description": "Lechuga romana para tus comidas y recetas. Venta por pieza. Consulta su disponibilidad."
@@ -269,7 +269,7 @@
     "unit": "kg",
     "price": 22.9,
     "offerPrice": null,
-    "image": "col.svg",
+    "image": "fotos/col.jpg",
     "available": true,
     "priceConfirmed": false,
     "description": "Col para tus comidas y recetas. Venta por kg. Consulta su disponibilidad."
@@ -280,7 +280,7 @@
     "unit": "kg",
     "price": 44.9,
     "offerPrice": null,
-    "image": "berenjena.svg",
+    "image": "fotos/berenjena.jpg",
     "available": true,
     "priceConfirmed": false,
     "description": "Berenjena para tus comidas y recetas. Venta por kg. Consulta su disponibilidad."
@@ -291,7 +291,7 @@
     "unit": "pieza",
     "price": 12,
     "offerPrice": null,
-    "image": "elote.svg",
+    "image": "fotos/elote.jpg",
     "available": true,
     "priceConfirmed": false,
     "description": "Elote para tus comidas y recetas. Venta por pieza. Consulta su disponibilidad."
@@ -302,7 +302,7 @@
     "unit": "kg",
     "price": 119.9,
     "offerPrice": null,
-    "image": "ajo.svg",
+    "image": "fotos/ajo.jpg",
     "available": true,
     "priceConfirmed": false,
     "description": "Ajo para tus comidas y recetas. Venta por kg. Consulta su disponibilidad."
@@ -313,7 +313,7 @@
     "unit": "kg",
     "price": 34.9,
     "offerPrice": null,
-    "image": "jalapeno.svg",
+    "image": "fotos/jalapeno.jpg",
     "available": true,
     "priceConfirmed": false,
     "description": "Chile jalapeño para tus comidas y recetas. Venta por kg. Consulta su disponibilidad."
@@ -324,7 +324,7 @@
     "unit": "kg",
     "price": 39.9,
     "offerPrice": null,
-    "image": "serrano.svg",
+    "image": "fotos/jalapeno.jpg",
     "available": true,
     "priceConfirmed": false,
     "description": "Chile serrano para tus comidas y recetas. Venta por kg. Consulta su disponibilidad."
@@ -335,7 +335,7 @@
     "unit": "kg",
     "price": 59.9,
     "offerPrice": null,
-    "image": "pimiento.svg",
+    "image": "fotos/pimiento.jpg",
     "available": true,
     "priceConfirmed": false,
     "description": "Pimiento verde para tus comidas y recetas. Venta por kg. Consulta su disponibilidad."
@@ -346,7 +346,7 @@
     "unit": "manojo",
     "price": 9.9,
     "offerPrice": null,
-    "image": "cilantro.svg",
+    "image": "fotos/cilantro.jpg",
     "available": true,
     "priceConfirmed": false,
     "description": "Cilantro para tus comidas y recetas. Venta por manojo. Consulta su disponibilidad."
@@ -357,7 +357,7 @@
     "unit": "manojo",
     "price": 9.9,
     "offerPrice": null,
-    "image": "perejil.svg",
+    "image": "fotos/perejil.jpg",
     "available": true,
     "priceConfirmed": false,
     "description": "Perejil para tus comidas y recetas. Venta por manojo. Consulta su disponibilidad."
@@ -368,7 +368,7 @@
     "unit": "manojo",
     "price": 12,
     "offerPrice": null,
-    "image": "hierbabuena.svg",
+    "image": "fotos/hierbabuena.jpg",
     "available": true,
     "priceConfirmed": false,
     "description": "Hierbabuena para tus comidas y recetas. Venta por manojo. Consulta su disponibilidad."

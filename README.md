@@ -103,3 +103,7 @@ Fotografías de referencia: `docs/IMAGENES.md`. El logotipo es una propuesta del
 ## Datos comerciales confirmados
 
 WhatsApp: [476 232 80 60](https://wa.me/524762328060). Dirección: Blvd. Emiliano Zapata núm. 336, San Francisco del Rincón, Guanajuato. Horario: 7:00 a. m. a 9:00 p. m. Se conserva privado el número personal del encargado.
+
+## Fotografías del catálogo
+
+Los 104 productos tienen fotografías reales de referencia; algunas variedades comparten una foto de la misma familia. Se usan 81 imágenes verificadas de Wikimedia Commons. [Créditos de las fotografías](https://fruteria-super-sega.vercel.app/fotos.html). La foto de chile puya es representativa de chiles secos, no una identificación exacta de esa variedad.

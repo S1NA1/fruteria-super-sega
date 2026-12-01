@@ -8,7 +8,7 @@
     "available": true,
     "priceConfirmed": false,
     "description": "Chile de árbol. Venta por kg. Consulta disponibilidad y precio vigente por WhatsApp. Fotografía de referencia de esta variedad.",
-    "image": "arbol.jpg"
+    "image": "fotos/arbol.jpg"
   },
   {
     "name": "Chile guajillo",
@@ -19,7 +19,7 @@
     "available": true,
     "priceConfirmed": false,
     "description": "Chile guajillo. Venta por kg. Consulta disponibilidad y precio vigente por WhatsApp. Fotografía de referencia de esta variedad.",
-    "image": "guajillo.jpg"
+    "image": "fotos/guajillo.jpg"
   },
   {
     "name": "Chile puya",
@@ -30,7 +30,7 @@
     "available": true,
     "priceConfirmed": false,
     "description": "Chile puya. Venta por kg. Consulta disponibilidad y precio vigente por WhatsApp. Imagen representativa; puede mostrar otra variedad.",
-    "image": "serrano.svg"
+    "image": "fotos/chiles-secos.jpg"
   },
   {
     "name": "Chile habanero",
@@ -41,7 +41,7 @@
     "available": true,
     "priceConfirmed": false,
     "description": "Chile habanero. Venta por kg. Consulta disponibilidad y precio vigente por WhatsApp. Fotografía de referencia de esta variedad.",
-    "image": "habanero.jpg"
+    "image": "fotos/habanero.jpg"
   },
   {
     "name": "Chile poblano",
@@ -52,7 +52,7 @@
     "available": true,
     "priceConfirmed": false,
     "description": "Chile poblano. Venta por kg. Consulta disponibilidad y precio vigente por WhatsApp. Imagen representativa; puede mostrar otra variedad.",
-    "image": "serrano.svg"
+    "image": "fotos/poblano.jpg"
   },
   {
     "name": "Chile ancho",
@@ -63,7 +63,7 @@
     "available": true,
     "priceConfirmed": false,
     "description": "Chile ancho. Venta por kg. Consulta disponibilidad y precio vigente por WhatsApp. Imagen representativa; puede mostrar otra variedad.",
-    "image": "serrano.svg"
+    "image": "fotos/chiles-secos.jpg"
   },
   {
     "name": "Chile pasilla",
@@ -74,7 +74,7 @@
     "available": true,
     "priceConfirmed": false,
     "description": "Chile pasilla. Venta por kg. Consulta disponibilidad y precio vigente por WhatsApp. Imagen representativa; puede mostrar otra variedad.",
-    "image": "serrano.svg"
+    "image": "fotos/pasilla.jpg"
   },
   {
     "name": "Chile chipotle seco",
@@ -85,7 +85,7 @@
     "available": true,
     "priceConfirmed": false,
     "description": "Chile chipotle seco. Venta por kg. Consulta disponibilidad y precio vigente por WhatsApp. Imagen representativa; puede mostrar otra variedad.",
-    "image": "serrano.svg"
+    "image": "fotos/chipotle.jpg"
   },
   {
     "name": "Chile morita",
@@ -96,7 +96,7 @@
     "available": true,
     "priceConfirmed": false,
     "description": "Chile morita. Venta por kg. Consulta disponibilidad y precio vigente por WhatsApp. Imagen representativa; puede mostrar otra variedad.",
-    "image": "serrano.svg"
+    "image": "fotos/chipotle.jpg"
   },
   {
     "name": "Chile cascabel",
@@ -107,7 +107,7 @@
     "available": true,
     "priceConfirmed": false,
     "description": "Chile cascabel. Venta por kg. Consulta disponibilidad y precio vigente por WhatsApp. Imagen representativa; puede mostrar otra variedad.",
-    "image": "serrano.svg"
+    "image": "fotos/cascabel.jpg"
   },
   {
     "name": "Chile mulato",
@@ -118,7 +118,7 @@
     "available": true,
     "priceConfirmed": false,
     "description": "Chile mulato. Venta por kg. Consulta disponibilidad y precio vigente por WhatsApp. Imagen representativa; puede mostrar otra variedad.",
-    "image": "serrano.svg"
+    "image": "fotos/mulato.jpg"
   },
   {
     "name": "Chile chilaca",
@@ -129,7 +129,7 @@
     "available": true,
     "priceConfirmed": false,
     "description": "Chile chilaca. Venta por kg. Consulta disponibilidad y precio vigente por WhatsApp. Imagen representativa; puede mostrar otra variedad.",
-    "image": "serrano.svg"
+    "image": "fotos/poblano.jpg"
   },
   {
     "name": "Chile manzano",
@@ -140,7 +140,7 @@
     "available": true,
     "priceConfirmed": false,
     "description": "Chile manzano. Venta por kg. Consulta disponibilidad y precio vigente por WhatsApp. Imagen representativa; puede mostrar otra variedad.",
-    "image": "serrano.svg"
+    "image": "fotos/manzano.jpg"
   },
   {
     "name": "Papaya Maradol",
@@ -151,7 +151,7 @@
     "available": true,
     "priceConfirmed": false,
     "description": "Papaya Maradol. Venta por kg. Consulta disponibilidad y precio vigente por WhatsApp. Imagen representativa; puede mostrar otra variedad.",
-    "image": "melon.svg"
+    "image": "fotos/papaya.jpg"
   },
   {
     "name": "Guayaba",
@@ -162,7 +162,7 @@
     "available": true,
     "priceConfirmed": false,
     "description": "Guayaba. Venta por kg. Consulta disponibilidad y precio vigente por WhatsApp. Imagen representativa; puede mostrar otra variedad.",
-    "image": "melon.svg"
+    "image": "fotos/guayaba.jpg"
   },
   {
     "name": "Toronja rosa",
@@ -173,7 +173,7 @@
     "available": true,
     "priceConfirmed": false,
     "description": "Toronja rosa. Venta por kg. Consulta disponibilidad y precio vigente por WhatsApp. Imagen representativa; puede mostrar otra variedad.",
-    "image": "melon.svg"
+    "image": "fotos/toronja.jpg"
   },
   {
     "name": "Limón amarillo",
@@ -184,7 +184,7 @@
     "available": true,
     "priceConfirmed": false,
     "description": "Limón amarillo. Venta por kg. Consulta disponibilidad y precio vigente por WhatsApp. Imagen representativa; puede mostrar otra variedad.",
-    "image": "melon.svg"
+    "image": "fotos/limon-amarillo.jpg"
   },
   {
     "name": "Coco",
@@ -195,7 +195,7 @@
     "available": true,
     "priceConfirmed": false,
     "description": "Coco. Venta por pieza. Consulta disponibilidad y precio vigente por WhatsApp. Imagen representativa; puede mostrar otra variedad.",
-    "image": "melon.svg"
+    "image": "fotos/coco.jpg"
   },
   {
     "name": "Ciruela roja",
@@ -206,7 +206,7 @@
     "available": true,
     "priceConfirmed": false,
     "description": "Ciruela roja. Venta por kg. Consulta disponibilidad y precio vigente por WhatsApp. Imagen representativa; puede mostrar otra variedad.",
-    "image": "melon.svg"
+    "image": "fotos/ciruela.jpg"
   },
   {
     "name": "Ciruela negra",
@@ -217,7 +217,7 @@
     "available": true,
     "priceConfirmed": false,
     "description": "Ciruela negra. Venta por kg. Consulta disponibilidad y precio vigente por WhatsApp. Imagen representativa; puede mostrar otra variedad.",
-    "image": "melon.svg"
+    "image": "fotos/ciruela.jpg"
   },
   {
     "name": "Nectarina",
@@ -228,7 +228,7 @@
     "available": true,
     "priceConfirmed": false,
     "description": "Nectarina. Venta por kg. Consulta disponibilidad y precio vigente por WhatsApp. Imagen representativa; puede mostrar otra variedad.",
-    "image": "melon.svg"
+    "image": "fotos/durazno.jpg"
   },
   {
     "name": "Granada",
@@ -239,7 +239,7 @@
     "available": true,
     "priceConfirmed": false,
     "description": "Granada. Venta por kg. Consulta disponibilidad y precio vigente por WhatsApp. Imagen representativa; puede mostrar otra variedad.",
-    "image": "melon.svg"
+    "image": "fotos/granada.jpg"
   },
   {
     "name": "Higo",
@@ -250,7 +250,7 @@
     "available": true,
     "priceConfirmed": false,
     "description": "Higo. Venta por kg. Consulta disponibilidad y precio vigente por WhatsApp. Imagen representativa; puede mostrar otra variedad.",
-    "image": "melon.svg"
+    "image": "fotos/higo.jpg"
   },
   {
     "name": "Tuna verde",
@@ -261,7 +261,7 @@
     "available": true,
     "priceConfirmed": false,
     "description": "Tuna verde. Venta por kg. Consulta disponibilidad y precio vigente por WhatsApp. Imagen representativa; puede mostrar otra variedad.",
-    "image": "melon.svg"
+    "image": "fotos/pitahaya.jpg"
   },
   {
     "name": "Tuna roja",
@@ -272,7 +272,7 @@
     "available": true,
     "priceConfirmed": false,
     "description": "Tuna roja. Venta por kg. Consulta disponibilidad y precio vigente por WhatsApp. Imagen representativa; puede mostrar otra variedad.",
-    "image": "melon.svg"
+    "image": "fotos/pitahaya.jpg"
   },
   {
     "name": "Pitahaya",
@@ -283,7 +283,7 @@
     "available": true,
     "priceConfirmed": false,
     "description": "Pitahaya. Venta por kg. Consulta disponibilidad y precio vigente por WhatsApp. Imagen representativa; puede mostrar otra variedad.",
-    "image": "melon.svg"
+    "image": "fotos/pitahaya.jpg"
   },
   {
     "name": "Maracuyá",
@@ -294,7 +294,7 @@
     "available": true,
     "priceConfirmed": false,
     "description": "Maracuyá. Venta por kg. Consulta disponibilidad y precio vigente por WhatsApp. Imagen representativa; puede mostrar otra variedad.",
-    "image": "melon.svg"
+    "image": "fotos/maracuya.jpg"
   },
   {
     "name": "Arándano",
@@ -305,7 +305,7 @@
     "available": true,
     "priceConfirmed": false,
     "description": "Arándano. Venta por kg. Consulta disponibilidad y precio vigente por WhatsApp. Imagen representativa; puede mostrar otra variedad.",
-    "image": "melon.svg"
+    "image": "fotos/arandano.jpg"
   },
   {
     "name": "Frambuesa",
@@ -316,7 +316,7 @@
     "available": true,
     "priceConfirmed": false,
     "description": "Frambuesa. Venta por kg. Consulta disponibilidad y precio vigente por WhatsApp. Imagen representativa; puede mostrar otra variedad.",
-    "image": "melon.svg"
+    "image": "fotos/frambuesa.jpg"
   },
   {
     "name": "Zarzamora",
@@ -327,7 +327,7 @@
     "available": true,
     "priceConfirmed": false,
     "description": "Zarzamora. Venta por kg. Consulta disponibilidad y precio vigente por WhatsApp. Imagen representativa; puede mostrar otra variedad.",
-    "image": "melon.svg"
+    "image": "fotos/zarzamora.jpg"
   },
   {
     "name": "Tamarindo",
@@ -338,7 +338,7 @@
     "available": true,
     "priceConfirmed": false,
     "description": "Tamarindo. Venta por kg. Consulta disponibilidad y precio vigente por WhatsApp. Imagen representativa; puede mostrar otra variedad.",
-    "image": "melon.svg"
+    "image": "fotos/tamarindo.jpg"
   },
   {
     "name": "Tejocote",
@@ -349,7 +349,7 @@
     "available": true,
     "priceConfirmed": false,
     "description": "Tejocote. Venta por kg. Consulta disponibilidad y precio vigente por WhatsApp. Imagen representativa; puede mostrar otra variedad.",
-    "image": "melon.svg"
+    "image": "fotos/tejocote.jpg"
   },
   {
     "name": "Plátano macho",
@@ -360,7 +360,7 @@
     "available": true,
     "priceConfirmed": false,
     "description": "Plátano macho. Venta por kg. Consulta disponibilidad y precio vigente por WhatsApp. Imagen representativa; puede mostrar otra variedad.",
-    "image": "melon.svg"
+    "image": "fotos/platano.jpg"
   },
   {
     "name": "Plátano dominico",
@@ -371,7 +371,7 @@
     "available": true,
     "priceConfirmed": false,
     "description": "Plátano dominico. Venta por kg. Consulta disponibilidad y precio vigente por WhatsApp. Imagen representativa; puede mostrar otra variedad.",
-    "image": "melon.svg"
+    "image": "fotos/platano.jpg"
   },
   {
     "name": "Manzana Golden",
@@ -382,7 +382,7 @@
     "available": true,
     "priceConfirmed": false,
     "description": "Manzana Golden. Venta por kg. Consulta disponibilidad y precio vigente por WhatsApp. Imagen representativa; puede mostrar otra variedad.",
-    "image": "melon.svg"
+    "image": "fotos/manzana-roja.jpg"
   },
   {
     "name": "Manzana Gala",
@@ -393,7 +393,7 @@
     "available": true,
     "priceConfirmed": false,
     "description": "Manzana Gala. Venta por kg. Consulta disponibilidad y precio vigente por WhatsApp. Imagen representativa; puede mostrar otra variedad.",
-    "image": "melon.svg"
+    "image": "fotos/manzana-roja.jpg"
   },
   {
     "name": "Manzana Fuji",
@@ -404,7 +404,7 @@
     "available": true,
     "priceConfirmed": false,
     "description": "Manzana Fuji. Venta por kg. Consulta disponibilidad y precio vigente por WhatsApp. Imagen representativa; puede mostrar otra variedad.",
-    "image": "melon.svg"
+    "image": "fotos/manzana-roja.jpg"
   },
   {
     "name": "Mango Ataulfo",
@@ -415,7 +415,7 @@
     "available": true,
     "priceConfirmed": false,
     "description": "Mango Ataulfo. Venta por kg. Consulta disponibilidad y precio vigente por WhatsApp. Imagen representativa; puede mostrar otra variedad.",
-    "image": "melon.svg"
+    "image": "fotos/mango.jpg"
   },
   {
     "name": "Mango Petacón",
@@ -426,7 +426,7 @@
     "available": true,
     "priceConfirmed": false,
     "description": "Mango Petacón. Venta por kg. Consulta disponibilidad y precio vigente por WhatsApp. Imagen representativa; puede mostrar otra variedad.",
-    "image": "melon.svg"
+    "image": "fotos/mango.jpg"
   },
   {
     "name": "Uva verde",
@@ -437,7 +437,7 @@
     "available": true,
     "priceConfirmed": false,
     "description": "Uva verde. Venta por kg. Consulta disponibilidad y precio vigente por WhatsApp. Imagen representativa; puede mostrar otra variedad.",
-    "image": "melon.svg"
+    "image": "fotos/uva.jpg"
   },
   {
     "name": "Uva roja",
@@ -448,7 +448,7 @@
     "available": true,
     "priceConfirmed": false,
     "description": "Uva roja. Venta por kg. Consulta disponibilidad y precio vigente por WhatsApp. Imagen representativa; puede mostrar otra variedad.",
-    "image": "melon.svg"
+    "image": "fotos/uva.jpg"
   },
   {
     "name": "Pera Bartlett",
@@ -459,7 +459,7 @@
     "available": true,
     "priceConfirmed": false,
     "description": "Pera Bartlett. Venta por kg. Consulta disponibilidad y precio vigente por WhatsApp. Imagen representativa; puede mostrar otra variedad.",
-    "image": "melon.svg"
+    "image": "fotos/pera.jpg"
   },
   {
     "name": "Melón chino",
@@ -470,7 +470,7 @@
     "available": true,
     "priceConfirmed": false,
     "description": "Melón chino. Venta por kg. Consulta disponibilidad y precio vigente por WhatsApp. Imagen representativa; puede mostrar otra variedad.",
-    "image": "melon.svg"
+    "image": "fotos/melon.jpg"
   },
   {
     "name": "Mandarina clementina",
@@ -481,7 +481,7 @@
     "available": true,
     "priceConfirmed": false,
     "description": "Mandarina clementina. Venta por kg. Consulta disponibilidad y precio vigente por WhatsApp. Imagen representativa; puede mostrar otra variedad.",
-    "image": "melon.svg"
+    "image": "fotos/mandarina.jpg"
   },
   {
     "name": "Naranja Valencia",
@@ -492,7 +492,7 @@
     "available": true,
     "priceConfirmed": false,
     "description": "Naranja Valencia. Venta por kg. Consulta disponibilidad y precio vigente por WhatsApp. Imagen representativa; puede mostrar otra variedad.",
-    "image": "melon.svg"
+    "image": "fotos/naranja.jpg"
   },
   {
     "name": "Lima",
@@ -503,7 +503,7 @@
     "available": true,
     "priceConfirmed": false,
     "description": "Lima. Venta por kg. Consulta disponibilidad y precio vigente por WhatsApp. Imagen representativa; puede mostrar otra variedad.",
-    "image": "melon.svg"
+    "image": "fotos/limon.jpg"
   },
   {
     "name": "Calabacita",
@@ -514,7 +514,7 @@
     "available": true,
     "priceConfirmed": false,
     "description": "Calabacita. Venta por kg. Consulta disponibilidad y precio vigente por WhatsApp. Imagen representativa; puede mostrar otra variedad.",
-    "image": "zanahoria.svg"
+    "image": "fotos/calabacita.jpg"
   },
   {
     "name": "Chayote",
@@ -525,7 +525,7 @@
     "available": true,
     "priceConfirmed": false,
     "description": "Chayote. Venta por kg. Consulta disponibilidad y precio vigente por WhatsApp. Imagen representativa; puede mostrar otra variedad.",
-    "image": "zanahoria.svg"
+    "image": "fotos/chayote.jpg"
   },
   {
     "name": "Betabel",
@@ -536,7 +536,7 @@
     "available": true,
     "priceConfirmed": false,
     "description": "Betabel. Venta por kg. Consulta disponibilidad y precio vigente por WhatsApp. Imagen representativa; puede mostrar otra variedad.",
-    "image": "zanahoria.svg"
+    "image": "fotos/betabel.png"
   },
   {
     "name": "Camote",
@@ -547,7 +547,7 @@
     "available": true,
     "priceConfirmed": false,
     "description": "Camote. Venta por kg. Consulta disponibilidad y precio vigente por WhatsApp. Imagen representativa; puede mostrar otra variedad.",
-    "image": "zanahoria.svg"
+    "image": "fotos/camote.jpg"
   },
   {
     "name": "Jícama",
@@ -558,7 +558,7 @@
     "available": true,
     "priceConfirmed": false,
     "description": "Jícama. Venta por kg. Consulta disponibilidad y precio vigente por WhatsApp. Imagen representativa; puede mostrar otra variedad.",
-    "image": "zanahoria.svg"
+    "image": "fotos/jicama.jpg"
   },
   {
     "name": "Rábano",
@@ -569,7 +569,7 @@
     "available": true,
     "priceConfirmed": false,
     "description": "Rábano. Venta por kg. Consulta disponibilidad y precio vigente por WhatsApp. Imagen representativa; puede mostrar otra variedad.",
-    "image": "zanahoria.svg"
+    "image": "fotos/rabano.jpg"
   },
   {
     "name": "Coliflor",
@@ -580,7 +580,7 @@
     "available": true,
     "priceConfirmed": false,
     "description": "Coliflor. Venta por pieza. Consulta disponibilidad y precio vigente por WhatsApp. Imagen representativa; puede mostrar otra variedad.",
-    "image": "zanahoria.svg"
+    "image": "fotos/coliflor.jpg"
   },
   {
     "name": "Apio",
@@ -591,7 +591,7 @@
     "available": true,
     "priceConfirmed": false,
     "description": "Apio. Venta por kg. Consulta disponibilidad y precio vigente por WhatsApp. Imagen representativa; puede mostrar otra variedad.",
-    "image": "zanahoria.svg"
+    "image": "fotos/apio.jpg"
   },
   {
     "name": "Espinaca",
@@ -602,7 +602,7 @@
     "available": true,
     "priceConfirmed": false,
     "description": "Espinaca. Venta por manojo. Consulta disponibilidad y precio vigente por WhatsApp. Imagen representativa; puede mostrar otra variedad.",
-    "image": "zanahoria.svg"
+    "image": "fotos/pina.jpg"
   },
   {
     "name": "Nopal limpio",
@@ -613,7 +613,7 @@
     "available": true,
     "priceConfirmed": false,
     "description": "Nopal limpio. Venta por kg. Consulta disponibilidad y precio vigente por WhatsApp. Imagen representativa; puede mostrar otra variedad.",
-    "image": "zanahoria.svg"
+    "image": "fotos/nopal.jpg"
   },
   {
     "name": "Champiñón",
@@ -624,7 +624,7 @@
     "available": true,
     "priceConfirmed": false,
     "description": "Champiñón. Venta por kg. Consulta disponibilidad y precio vigente por WhatsApp. Imagen representativa; puede mostrar otra variedad.",
-    "image": "zanahoria.svg"
+    "image": "fotos/champinon.jpg"
   },
   {
     "name": "Hongo portobello",
@@ -635,7 +635,7 @@
     "available": true,
     "priceConfirmed": false,
     "description": "Hongo portobello. Venta por kg. Consulta disponibilidad y precio vigente por WhatsApp. Imagen representativa; puede mostrar otra variedad.",
-    "image": "zanahoria.svg"
+    "image": "fotos/champinon.jpg"
   },
   {
     "name": "Tomate verde",
@@ -646,7 +646,7 @@
     "available": true,
     "priceConfirmed": false,
     "description": "Tomate verde. Venta por kg. Consulta disponibilidad y precio vigente por WhatsApp. Imagen representativa; puede mostrar otra variedad.",
-    "image": "zanahoria.svg"
+    "image": "fotos/tomate-verde.jpg"
   },
   {
     "name": "Jitomate bola",
@@ -657,7 +657,7 @@
     "available": true,
     "priceConfirmed": false,
     "description": "Jitomate bola. Venta por kg. Consulta disponibilidad y precio vigente por WhatsApp. Imagen representativa; puede mostrar otra variedad.",
-    "image": "jitomate.jpg"
+    "image": "fotos/jitomate.jpg"
   },
   {
     "name": "Lechuga orejona",
@@ -668,7 +668,7 @@
     "available": true,
     "priceConfirmed": false,
     "description": "Lechuga orejona. Venta por pieza. Consulta disponibilidad y precio vigente por WhatsApp. Imagen representativa; puede mostrar otra variedad.",
-    "image": "zanahoria.svg"
+    "image": "fotos/col.jpg"
   },
   {
     "name": "Lechuga italiana",
@@ -679,7 +679,7 @@
     "available": true,
     "priceConfirmed": false,
     "description": "Lechuga italiana. Venta por pieza. Consulta disponibilidad y precio vigente por WhatsApp. Imagen representativa; puede mostrar otra variedad.",
-    "image": "zanahoria.svg"
+    "image": "fotos/col.jpg"
   },
   {
     "name": "Pimiento rojo",
@@ -690,7 +690,7 @@
     "available": true,
     "priceConfirmed": false,
     "description": "Pimiento rojo. Venta por kg. Consulta disponibilidad y precio vigente por WhatsApp. Imagen representativa; puede mostrar otra variedad.",
-    "image": "zanahoria.svg"
+    "image": "fotos/pimiento.jpg"
   },
   {
     "name": "Pimiento amarillo",
@@ -701,7 +701,7 @@
     "available": true,
     "priceConfirmed": false,
     "description": "Pimiento amarillo. Venta por kg. Consulta disponibilidad y precio vigente por WhatsApp. Imagen representativa; puede mostrar otra variedad.",
-    "image": "zanahoria.svg"
+    "image": "fotos/pimiento.jpg"
   },
   {
     "name": "Col morada",
@@ -712,7 +712,7 @@
     "available": true,
     "priceConfirmed": false,
     "description": "Col morada. Venta por kg. Consulta disponibilidad y precio vigente por WhatsApp. Imagen representativa; puede mostrar otra variedad.",
-    "image": "zanahoria.svg"
+    "image": "fotos/col-morada.jpg"
   },
   {
     "name": "Epazote",
@@ -723,7 +723,7 @@
     "available": true,
     "priceConfirmed": false,
     "description": "Epazote. Venta por manojo. Consulta disponibilidad y precio vigente por WhatsApp. Imagen representativa; puede mostrar otra variedad.",
-    "image": "cilantro.svg"
+    "image": "fotos/epazote.jpg"
   },
   {
     "name": "Romero",
@@ -734,7 +734,7 @@
     "available": true,
     "priceConfirmed": false,
     "description": "Romero. Venta por manojo. Consulta disponibilidad y precio vigente por WhatsApp. Imagen representativa; puede mostrar otra variedad.",
-    "image": "cilantro.svg"
+    "image": "fotos/romero.jpg"
   },
   {
     "name": "Tomillo",
@@ -745,7 +745,7 @@
     "available": true,
     "priceConfirmed": false,
     "description": "Tomillo. Venta por manojo. Consulta disponibilidad y precio vigente por WhatsApp. Imagen representativa; puede mostrar otra variedad.",
-    "image": "cilantro.svg"
+    "image": "fotos/tomillo.jpg"
   },
   {
     "name": "Albahaca",
@@ -756,7 +756,7 @@
     "available": true,
     "priceConfirmed": false,
     "description": "Albahaca. Venta por manojo. Consulta disponibilidad y precio vigente por WhatsApp. Imagen representativa; puede mostrar otra variedad.",
-    "image": "cilantro.svg"
+    "image": "fotos/albahaca.jpg"
   },
   {
     "name": "Orégano fresco",
@@ -767,6 +767,6 @@
     "available": true,
     "priceConfirmed": false,
     "description": "Orégano fresco. Venta por manojo. Consulta disponibilidad y precio vigente por WhatsApp. Imagen representativa; puede mostrar otra variedad.",
-    "image": "cilantro.svg"
+    "image": "fotos/oregano.jpg"
   }
 ]

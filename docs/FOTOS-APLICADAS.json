@@ -1,0 +1,418 @@
+[
+  {
+    "producto": "Fresa",
+    "foto": "fotos/fresa.jpg"
+  },
+  {
+    "producto": "Aguacate Hass",
+    "foto": "fotos/aguacate.jpg"
+  },
+  {
+    "producto": "Plátano",
+    "foto": "fotos/platano.jpg"
+  },
+  {
+    "producto": "Jitomate saladet",
+    "foto": "fotos/jitomate.jpg"
+  },
+  {
+    "producto": "Manzana roja",
+    "foto": "fotos/manzana-roja.jpg"
+  },
+  {
+    "producto": "Manzana verde",
+    "foto": "fotos/manzana-verde.jpg"
+  },
+  {
+    "producto": "Naranja",
+    "foto": "fotos/naranja.jpg"
+  },
+  {
+    "producto": "Mandarina",
+    "foto": "fotos/mandarina.jpg"
+  },
+  {
+    "producto": "Limón con semilla",
+    "foto": "fotos/limon.jpg"
+  },
+  {
+    "producto": "Piña",
+    "foto": "fotos/pina.jpg"
+  },
+  {
+    "producto": "Sandía",
+    "foto": "fotos/sandia.jpg"
+  },
+  {
+    "producto": "Melón",
+    "foto": "fotos/melon.jpg"
+  },
+  {
+    "producto": "Mango",
+    "foto": "fotos/mango.jpg"
+  },
+  {
+    "producto": "Uva morada",
+    "foto": "fotos/uva.jpg"
+  },
+  {
+    "producto": "Pera",
+    "foto": "fotos/pera.jpg"
+  },
+  {
+    "producto": "Durazno",
+    "foto": "fotos/durazno.jpg"
+  },
+  {
+    "producto": "Kiwi",
+    "foto": "fotos/kiwi.jpg"
+  },
+  {
+    "producto": "Papa blanca",
+    "foto": "fotos/papa.jpg"
+  },
+  {
+    "producto": "Zanahoria",
+    "foto": "fotos/zanahoria.jpg"
+  },
+  {
+    "producto": "Cebolla blanca",
+    "foto": "fotos/cebolla-blanca.jpg"
+  },
+  {
+    "producto": "Cebolla morada",
+    "foto": "fotos/cebolla-morada.jpg"
+  },
+  {
+    "producto": "Pepino",
+    "foto": "fotos/pepino.jpg"
+  },
+  {
+    "producto": "Brócoli",
+    "foto": "fotos/col.jpg"
+  },
+  {
+    "producto": "Lechuga romana",
+    "foto": "fotos/col.jpg"
+  },
+  {
+    "producto": "Col",
+    "foto": "fotos/col.jpg"
+  },
+  {
+    "producto": "Berenjena",
+    "foto": "fotos/berenjena.jpg"
+  },
+  {
+    "producto": "Elote",
+    "foto": "fotos/elote.jpg"
+  },
+  {
+    "producto": "Ajo",
+    "foto": "fotos/ajo.jpg"
+  },
+  {
+    "producto": "Chile jalapeño",
+    "foto": "fotos/jalapeno.jpg"
+  },
+  {
+    "producto": "Chile serrano",
+    "foto": "fotos/jalapeno.jpg"
+  },
+  {
+    "producto": "Pimiento verde",
+    "foto": "fotos/pimiento.jpg"
+  },
+  {
+    "producto": "Cilantro",
+    "foto": "fotos/cilantro.jpg"
+  },
+  {
+    "producto": "Perejil",
+    "foto": "fotos/perejil.jpg"
+  },
+  {
+    "producto": "Hierbabuena",
+    "foto": "fotos/hierbabuena.jpg"
+  },
+  {
+    "producto": "Chile de árbol",
+    "foto": "fotos/arbol.jpg"
+  },
+  {
+    "producto": "Chile guajillo",
+    "foto": "fotos/guajillo.jpg"
+  },
+  {
+    "producto": "Chile puya",
+    "foto": "fotos/chiles-secos.jpg"
+  },
+  {
+    "producto": "Chile habanero",
+    "foto": "fotos/habanero.jpg"
+  },
+  {
+    "producto": "Chile poblano",
+    "foto": "fotos/poblano.jpg"
+  },
+  {
+    "producto": "Chile ancho",
+    "foto": "fotos/chiles-secos.jpg"
+  },
+  {
+    "producto": "Chile pasilla",
+    "foto": "fotos/pasilla.jpg"
+  },
+  {
+    "producto": "Chile chipotle seco",
+    "foto": "fotos/chipotle.jpg"
+  },
+  {
+    "producto": "Chile morita",
+    "foto": "fotos/chipotle.jpg"
+  },
+  {
+    "producto": "Chile cascabel",
+    "foto": "fotos/cascabel.jpg"
+  },
+  {
+    "producto": "Chile mulato",
+    "foto": "fotos/mulato.jpg"
+  },
+  {
+    "producto": "Chile chilaca",
+    "foto": "fotos/poblano.jpg"
+  },
+  {
+    "producto": "Chile manzano",
+    "foto": "fotos/manzano.jpg"
+  },
+  {
+    "producto": "Papaya Maradol",
+    "foto": "fotos/papaya.jpg"
+  },
+  {
+    "producto": "Guayaba",
+    "foto": "fotos/guayaba.jpg"
+  },
+  {
+    "producto": "Toronja rosa",
+    "foto": "fotos/toronja.jpg"
+  },
+  {
+    "producto": "Limón amarillo",
+    "foto": "fotos/limon-amarillo.jpg"
+  },
+  {
+    "producto": "Coco",
+    "foto": "fotos/coco.jpg"
+  },
+  {
+    "producto": "Ciruela roja",
+    "foto": "fotos/ciruela.jpg"
+  },
+  {
+    "producto": "Ciruela negra",
+    "foto": "fotos/ciruela.jpg"
+  },
+  {
+    "producto": "Nectarina",
+    "foto": "fotos/durazno.jpg"
+  },
+  {
+    "producto": "Granada",
+    "foto": "fotos/granada.jpg"
+  },
+  {
+    "producto": "Higo",
+    "foto": "fotos/higo.jpg"
+  },
+  {
+    "producto": "Tuna verde",
+    "foto": "fotos/pitahaya.jpg"
+  },
+  {
+    "producto": "Tuna roja",
+    "foto": "fotos/pitahaya.jpg"
+  },
+  {
+    "producto": "Pitahaya",
+    "foto": "fotos/pitahaya.jpg"
+  },
+  {
+    "producto": "Maracuyá",
+    "foto": "fotos/maracuya.jpg"
+  },
+  {
+    "producto": "Arándano",
+    "foto": "fotos/arandano.jpg"
+  },
+  {
+    "producto": "Frambuesa",
+    "foto": "fotos/frambuesa.jpg"
+  },
+  {
+    "producto": "Zarzamora",
+    "foto": "fotos/zarzamora.jpg"
+  },
+  {
+    "producto": "Tamarindo",
+    "foto": "fotos/tamarindo.jpg"
+  },
+  {
+    "producto": "Tejocote",
+    "foto": "fotos/tejocote.jpg"
+  },
+  {
+    "producto": "Plátano macho",
+    "foto": "fotos/platano.jpg"
+  },
+  {
+    "producto": "Plátano dominico",
+    "foto": "fotos/platano.jpg"
+  },
+  {
+    "producto": "Manzana Golden",
+    "foto": "fotos/manzana-roja.jpg"
+  },
+  {
+    "producto": "Manzana Gala",
+    "foto": "fotos/manzana-roja.jpg"
+  },
+  {
+    "producto": "Manzana Fuji",
+    "foto": "fotos/manzana-roja.jpg"
+  },
+  {
+    "producto": "Mango Ataulfo",
+    "foto": "fotos/mango.jpg"
+  },
+  {
+    "producto": "Mango Petacón",
+    "foto": "fotos/mango.jpg"
+  },
+  {
+    "producto": "Uva verde",
+    "foto": "fotos/uva.jpg"
+  },
+  {
+    "producto": "Uva roja",
+    "foto": "fotos/uva.jpg"
+  },
+  {
+    "producto": "Pera Bartlett",
+    "foto": "fotos/pera.jpg"
+  },
+  {
+    "producto": "Melón chino",
+    "foto": "fotos/melon.jpg"
+  },
+  {
+    "producto": "Mandarina clementina",
+    "foto": "fotos/mandarina.jpg"
+  },
+  {
+    "producto": "Naranja Valencia",
+    "foto": "fotos/naranja.jpg"
+  },
+  {
+    "producto": "Lima",
+    "foto": "fotos/limon.jpg"
+  },
+  {
+    "producto": "Calabacita",
+    "foto": "fotos/calabacita.jpg"
+  },
+  {
+    "producto": "Chayote",
+    "foto": "fotos/chayote.jpg"
+  },
+  {
+    "producto": "Betabel",
+    "foto": "fotos/betabel.png"
+  },
+  {
+    "producto": "Camote",
+    "foto": "fotos/camote.jpg"
+  },
+  {
+    "producto": "Jícama",
+    "foto": "fotos/jicama.jpg"
+  },
+  {
+    "producto": "Rábano",
+    "foto": "fotos/rabano.jpg"
+  },
+  {
+    "producto": "Coliflor",
+    "foto": "fotos/coliflor.jpg"
+  },
+  {
+    "producto": "Apio",
+    "foto": "fotos/apio.jpg"
+  },
+  {
+    "producto": "Espinaca",
+    "foto": "fotos/pina.jpg"
+  },
+  {
+    "producto": "Nopal limpio",
+    "foto": "fotos/nopal.jpg"
+  },
+  {
+    "producto": "Champiñón",
+    "foto": "fotos/champinon.jpg"
+  },
+  {
+    "producto": "Hongo portobello",
+    "foto": "fotos/champinon.jpg"
+  },
+  {
+    "producto": "Tomate verde",
+    "foto": "fotos/tomate-verde.jpg"
+  },
+  {
+    "producto": "Jitomate bola",
+    "foto": "fotos/jitomate.jpg"
+  },
+  {
+    "producto": "Lechuga orejona",
+    "foto": "fotos/col.jpg"
+  },
+  {
+    "producto": "Lechuga italiana",
+    "foto": "fotos/col.jpg"
+  },
+  {
+    "producto": "Pimiento rojo",
+    "foto": "fotos/pimiento.jpg"
+  },
+  {
+    "producto": "Pimiento amarillo",
+    "foto": "fotos/pimiento.jpg"
+  },
+  {
+    "producto": "Col morada",
+    "foto": "fotos/col-morada.jpg"
+  },
+  {
+    "producto": "Epazote",
+    "foto": "fotos/epazote.jpg"
+  },
+  {
+    "producto": "Romero",
+    "foto": "fotos/romero.jpg"
+  },
+  {
+    "producto": "Tomillo",
+    "foto": "fotos/tomillo.jpg"
+  },
+  {
+    "producto": "Albahaca",
+    "foto": "fotos/albahaca.jpg"
+  },
+  {
+    "producto": "Orégano fresco",
+    "foto": "fotos/oregano.jpg"
+  }
+]
