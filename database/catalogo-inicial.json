@@ -49,7 +49,7 @@
     "unit": "kg",
     "price": 49.9,
     "offerPrice": null,
-    "image": "manzana-roja.svg",
+    "image": "manzana-roja.jpg",
     "available": true,
     "priceConfirmed": false,
     "description": "Manzana roja para tus comidas y recetas. Venta por kg. Consulta su disponibilidad."
@@ -60,7 +60,7 @@
     "unit": "kg",
     "price": 54.9,
     "offerPrice": null,
-    "image": "manzana-verde.svg",
+    "image": "manzana-verde.jpg",
     "available": true,
     "priceConfirmed": false,
     "description": "Manzana verde para tus comidas y recetas. Venta por kg. Consulta su disponibilidad."
@@ -71,7 +71,7 @@
     "unit": "kg",
     "price": 24.9,
     "offerPrice": 19.9,
-    "image": "naranja.svg",
+    "image": "naranja.jpg",
     "available": true,
     "priceConfirmed": false,
     "description": "Naranja para tus comidas y recetas. Venta por kg. Consulta su disponibilidad."

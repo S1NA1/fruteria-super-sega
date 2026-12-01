@@ -21,3 +21,31 @@ Los precios iniciales son estimaciones para la presentación solicitadas por el 
 - Chile de árbol: [Chile de Árbol seco.JPG](https://commons.wikimedia.org/wiki/File:Chile_de_%C3%81rbol_seco.JPG), Diógenes el Filósofo, CC BY-SA 3.0. Miniatura descargada de Wikimedia Commons; se usa sin modificaciones.
 - Chile guajillo: [Capsicum annuum (Guajillo) - dried.jpg](https://commons.wikimedia.org/wiki/File:Capsicum_annuum_(Guajillo)_-_dried.jpg), ZooFari, dominio público. Miniatura descargada de Wikimedia Commons.
 - Chile habanero: [ARS-habanero.jpg](https://commons.wikimedia.org/wiki/File:ARS-habanero.jpg), Stephen Ausmus / USDA, dominio público. Miniatura descargada de Wikimedia Commons.
+
+## Fotografías verificadas de fruta
+
+- Manzana roja: [File:Red Apple.jpg](https://commons.wikimedia.org/wiki/File:Red_Apple.jpg), Abhijit Tembhekar from Mumbai, India, CC BY 2.0. Fotografía de referencia de Wikimedia Commons.
+- Manzana verde: [File:Granny smith and cross section.jpg](https://commons.wikimedia.org/wiki/File:Granny_smith_and_cross_section.jpg), 
+
+
+
+
+
+	
+		
+		fir0002  flagstaffotos [at] gmail.com
+		Canon 20D + Sigma 150mm f/2.8
+
+		
+                    
+                         
+                         
+                         
+                         
+                         
+                         
+		
+	
+
+, GFDL 1.2. Fotografía de referencia de Wikimedia Commons.
+- Naranja: [File:Oranges - whole-halved-segment.jpg](https://commons.wikimedia.org/wiki/File:Oranges_-_whole-halved-segment.jpg), Ivar Leidus, CC BY-SA 4.0. Fotografía de referencia de Wikimedia Commons.
