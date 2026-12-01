@@ -1,20 +1,28 @@
 PROYECTO FINAL — FRUTERÍA SUPER SEGA
 
-Aplicación: https://fruteria-super-sega.vercel.app/
-Repositorio: https://github.com/S1NA1/fruteria-super-sega
-Administración: https://fruteria-super-sega.vercel.app/admin/
+Aplicación funcionando:
+https://fruteria-super-sega.vercel.app/
 
-Descripción: catálogo de frutas, verduras, chiles y hierbas con consulta de precios y ofertas. Administración privada de productos, categorías, imágenes e información del negocio.
+Repositorio de GitHub:
+https://github.com/S1NA1/fruteria-super-sega
 
-Tecnologías: Node.js, API REST con ExpressJS, MySQL y mysql2. Interfaz HTML, CSS y JavaScript. Aplicación alojada en Vercel; MySQL en Railway.
+Negocio: Frutería Super SEGA.
+Dirección: Blvd. Emiliano Zapata núm. 336, San Francisco del Rincón, Guanajuato.
+Horario: 7:00 a. m. a 9:00 p. m.
+Contacto comercial para pedidos y comunicación con el negocio: 476 232 80 60.
+WhatsApp: https://wa.me/524762328060
+El encargado proporcionó esta línea comercial como contacto y prefirió conservar privado su número personal.
 
-Se incluyen 34 productos con precios aproximados marcados como referencia. El encargado puede actualizar y confirmar los precios.
+Descripción:
+Catálogo de frutas, verduras, chiles y hierbas con búsqueda, categorías, precios, ofertas, disponibilidad y fotografías de referencia. Las consultas y pedidos se continúan por WhatsApp. El panel privado permite al administrador agregar, modificar y eliminar productos y categorías, actualizar precios y ofertas, subir fotografías y mantener la información del negocio.
 
-DATOS QUE DEBE COMPLETAR EL ALUMNO ANTES DE ENVIAR:
-Nombre del alumno o integrantes (máximo 3): [completar]
-Nombre del encargado: [completar con el dato real]
-Teléfono o WhatsApp del encargado: [completar con autorización]
-Evaluación o validación del negocio: [coordinar con el encargado y el profesor]
+Tecnologías:
+Node.js, API REST con ExpressJS, MySQL y la librería mysql2. Interfaz HTML, CSS y JavaScript adaptable a celular. Aplicación publicada en Vercel y base MySQL alojada en Railway. Los datos se guardan en tablas sega_ dentro de la conexión indicada por el alumno en DBeaver.
 
-No adjuntar contraseñas, .env ni archivos de acceso privado a una entrega pública.
-Fecha mostrada en la captura más reciente: 1 de diciembre de 2026, 08:00, hora de México.
+El catálogo incluye 104 productos. Los precios aproximados están marcados como referencia y pueden confirmarse o actualizarse por el administrador. Las fotografías son imágenes de referencia, no fotografías tomadas en el negocio.
+
+Panel de administración:
+https://fruteria-super-sega.vercel.app/admin/
+Las credenciales se entregan por separado de forma privada; no se incluyen en el repositorio ni en este documento.
+
+La evaluación del negocio corresponde al encargado y al profesor; este documento no sustituye esa evaluación.

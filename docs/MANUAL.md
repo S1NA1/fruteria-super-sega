@@ -6,7 +6,7 @@
 2. Buscar un producto o elegir Frutas, Verduras, Chiles, Hierbas u Ofertas.
 3. Ordenar por nombre o menor precio si se desea.
 4. Abrir una ficha para consultar unidad, precio y disponibilidad.
-5. Usar Consultar por WhatsApp para abrir una conversación con el número comercial, cuando esté configurado. El envío del mensaje lo confirma la persona en WhatsApp.
+5. Usar Consultar por WhatsApp para abrir una conversación con el número comercial, en la línea comercial 476 232 80 60. El envío del mensaje lo confirma la persona en WhatsApp.
 
 Los importes marcados «Precio de referencia» son aproximados y requieren confirmación. No se reciben pedidos ni pagos en la web.
 
@@ -28,3 +28,7 @@ Si la página informa que no pudo conectar, revisar que MySQL en Railway siga ac
 ## Revisión con el encargado
 
 Mostrar el catálogo en un celular; pedir que revise categorías, productos, disponibilidad y precios; probar una actualización; confirmar los datos de contacto. La evaluación del negocio debe realizarla el encargado: no se genera ni se simula dentro del proyecto.
+
+## Datos comerciales confirmados
+
+WhatsApp: [476 232 80 60](https://wa.me/524762328060). Dirección: Blvd. Emiliano Zapata núm. 336, San Francisco del Rincón, Guanajuato. Horario: 7:00 a. m. a 9:00 p. m. Se conserva privado el número personal del encargado.

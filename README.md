@@ -10,11 +10,11 @@ Catálogo web para un negocio real, con administración privada. Proyecto final 
 
 ## Funcionalidad
 
-Catálogo público con 34 productos iniciales, búsqueda sin acentos, cuatro categorías, ofertas, ordenamiento por precio o nombre y fichas. Los precios aproximados solicitados para la entrega se muestran como **precios de referencia**. El administrador puede confirmar el precio real de cada producto.
+Catálogo público con 104 productos iniciales, búsqueda sin acentos, cuatro categorías, ofertas, ordenamiento por precio o nombre y fichas. Los precios aproximados solicitados para la entrega se muestran como **precios de referencia**. El administrador puede confirmar el precio real de cada producto.
 
 El administrador inicia sesión y puede agregar, modificar o borrar productos y categorías; actualizar precio, oferta, unidad y disponibilidad; subir fotografías JPG/PNG/WebP de hasta 1 MB; modificar WhatsApp comercial, dirección y horario; cambiar su contraseña y cerrar sesión. Los cambios persisten en MySQL y se reflejan para todos los visitantes.
 
-El catálogo permite consultar por WhatsApp cuando el encargado configura un número comercial. No recibe pedidos ni pagos. No integra SICAR ni maneja cuatro niveles de precios.
+El catálogo permite consultar por WhatsApp a través del número comercial 476 232 80 60. No recibe pedidos ni pagos. No integra SICAR ni maneja cuatro niveles de precios.
 
 ## Base de datos
 
@@ -98,4 +98,8 @@ Configurar las variables de producción en el proyecto **fruteria-super-sega** d
 
 Consultar `docs/ENTREGA.txt`, `docs/MANUAL.md` y `docs/AVANCE.md`. El teléfono/nombre del encargado y la evaluación por el negocio deben ser reales y aportados por el responsable; el programa no puede sustituir esa evaluación. No se han inventado dirección, horario ni teléfono.
 
-Fotografías e ilustraciones de referencia: `docs/IMAGENES.md`. El logotipo es una propuesta del proyecto, no una marca oficial proporcionada por el negocio.
+Fotografías de referencia: `docs/IMAGENES.md`. El logotipo es una propuesta del proyecto, no una marca oficial proporcionada por el negocio.
+
+## Datos comerciales confirmados
+
+WhatsApp: [476 232 80 60](https://wa.me/524762328060). Dirección: Blvd. Emiliano Zapata núm. 336, San Francisco del Rincón, Guanajuato. Horario: 7:00 a. m. a 9:00 p. m. Se conserva privado el número personal del encargado.
