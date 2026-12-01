@@ -7,8 +7,8 @@
     "offerPrice": null,
     "available": true,
     "priceConfirmed": false,
-    "description": "Chile de árbol. Venta por kg. Consulta disponibilidad y precio vigente por WhatsApp. Imagen representativa; puede mostrar otra variedad.",
-    "image": "serrano.svg"
+    "description": "Chile de árbol. Venta por kg. Consulta disponibilidad y precio vigente por WhatsApp. Fotografía de referencia de esta variedad.",
+    "image": "arbol.jpg"
   },
   {
     "name": "Chile guajillo",
@@ -18,8 +18,8 @@
     "offerPrice": null,
     "available": true,
     "priceConfirmed": false,
-    "description": "Chile guajillo. Venta por kg. Consulta disponibilidad y precio vigente por WhatsApp. Imagen representativa; puede mostrar otra variedad.",
-    "image": "serrano.svg"
+    "description": "Chile guajillo. Venta por kg. Consulta disponibilidad y precio vigente por WhatsApp. Fotografía de referencia de esta variedad.",
+    "image": "guajillo.jpg"
   },
   {
     "name": "Chile puya",
@@ -40,8 +40,8 @@
     "offerPrice": null,
     "available": true,
     "priceConfirmed": false,
-    "description": "Chile habanero. Venta por kg. Consulta disponibilidad y precio vigente por WhatsApp. Imagen representativa; puede mostrar otra variedad.",
-    "image": "jalapeno.svg"
+    "description": "Chile habanero. Venta por kg. Consulta disponibilidad y precio vigente por WhatsApp. Fotografía de referencia de esta variedad.",
+    "image": "habanero.jpg"
   },
   {
     "name": "Chile poblano",
