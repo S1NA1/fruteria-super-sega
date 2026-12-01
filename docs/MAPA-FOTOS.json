@@ -1,0 +1,522 @@
+[
+  {
+    "producto": "Fresa",
+    "foto": "fresa",
+    "estado": "directa"
+  },
+  {
+    "producto": "Aguacate Hass",
+    "foto": "aguacate",
+    "estado": "directa"
+  },
+  {
+    "producto": "Plátano",
+    "foto": "platano",
+    "estado": "directa"
+  },
+  {
+    "producto": "Jitomate saladet",
+    "foto": "jitomate",
+    "estado": "directa"
+  },
+  {
+    "producto": "Manzana roja",
+    "foto": "manzana-roja",
+    "estado": "directa"
+  },
+  {
+    "producto": "Manzana verde",
+    "foto": "manzana-verde",
+    "estado": "directa"
+  },
+  {
+    "producto": "Naranja",
+    "foto": "naranja",
+    "estado": "directa"
+  },
+  {
+    "producto": "Mandarina",
+    "foto": "mandarina",
+    "estado": "directa"
+  },
+  {
+    "producto": "Limón con semilla",
+    "foto": "limon",
+    "estado": "directa"
+  },
+  {
+    "producto": "Piña",
+    "foto": "pina",
+    "estado": "directa"
+  },
+  {
+    "producto": "Sandía",
+    "foto": null,
+    "estado": "pendiente"
+  },
+  {
+    "producto": "Melón",
+    "foto": "melon",
+    "estado": "directa"
+  },
+  {
+    "producto": "Mango",
+    "foto": "mango",
+    "estado": "directa"
+  },
+  {
+    "producto": "Uva morada",
+    "foto": "uva",
+    "estado": "directa"
+  },
+  {
+    "producto": "Pera",
+    "foto": "pera",
+    "estado": "directa"
+  },
+  {
+    "producto": "Durazno",
+    "foto": "durazno",
+    "estado": "directa"
+  },
+  {
+    "producto": "Kiwi",
+    "foto": "kiwi",
+    "estado": "directa"
+  },
+  {
+    "producto": "Papa blanca",
+    "foto": null,
+    "estado": "pendiente"
+  },
+  {
+    "producto": "Zanahoria",
+    "foto": "zanahoria",
+    "estado": "directa"
+  },
+  {
+    "producto": "Cebolla blanca",
+    "foto": null,
+    "estado": "pendiente"
+  },
+  {
+    "producto": "Cebolla morada",
+    "foto": null,
+    "estado": "pendiente"
+  },
+  {
+    "producto": "Pepino",
+    "foto": null,
+    "estado": "pendiente"
+  },
+  {
+    "producto": "Brócoli",
+    "foto": null,
+    "estado": "pendiente"
+  },
+  {
+    "producto": "Lechuga romana",
+    "foto": null,
+    "estado": "pendiente"
+  },
+  {
+    "producto": "Col",
+    "foto": null,
+    "estado": "pendiente"
+  },
+  {
+    "producto": "Berenjena",
+    "foto": null,
+    "estado": "pendiente"
+  },
+  {
+    "producto": "Elote",
+    "foto": null,
+    "estado": "pendiente"
+  },
+  {
+    "producto": "Ajo",
+    "foto": null,
+    "estado": "pendiente"
+  },
+  {
+    "producto": "Chile jalapeño",
+    "foto": null,
+    "estado": "pendiente"
+  },
+  {
+    "producto": "Chile serrano",
+    "foto": null,
+    "estado": "pendiente"
+  },
+  {
+    "producto": "Pimiento verde",
+    "foto": null,
+    "estado": "pendiente"
+  },
+  {
+    "producto": "Cilantro",
+    "foto": null,
+    "estado": "pendiente"
+  },
+  {
+    "producto": "Perejil",
+    "foto": null,
+    "estado": "pendiente"
+  },
+  {
+    "producto": "Hierbabuena",
+    "foto": null,
+    "estado": "pendiente"
+  },
+  {
+    "producto": "Chile de árbol",
+    "foto": null,
+    "estado": "pendiente"
+  },
+  {
+    "producto": "Chile guajillo",
+    "foto": "guajillo",
+    "estado": "directa"
+  },
+  {
+    "producto": "Chile puya",
+    "foto": null,
+    "estado": "pendiente"
+  },
+  {
+    "producto": "Chile habanero",
+    "foto": "habanero",
+    "estado": "directa"
+  },
+  {
+    "producto": "Chile poblano",
+    "foto": null,
+    "estado": "pendiente"
+  },
+  {
+    "producto": "Chile ancho",
+    "foto": null,
+    "estado": "pendiente"
+  },
+  {
+    "producto": "Chile pasilla",
+    "foto": null,
+    "estado": "pendiente"
+  },
+  {
+    "producto": "Chile chipotle seco",
+    "foto": null,
+    "estado": "pendiente"
+  },
+  {
+    "producto": "Chile morita",
+    "foto": null,
+    "estado": "pendiente"
+  },
+  {
+    "producto": "Chile cascabel",
+    "foto": null,
+    "estado": "pendiente"
+  },
+  {
+    "producto": "Chile mulato",
+    "foto": null,
+    "estado": "pendiente"
+  },
+  {
+    "producto": "Chile chilaca",
+    "foto": null,
+    "estado": "pendiente"
+  },
+  {
+    "producto": "Chile manzano",
+    "foto": null,
+    "estado": "pendiente"
+  },
+  {
+    "producto": "Papaya Maradol",
+    "foto": "papaya",
+    "estado": "directa"
+  },
+  {
+    "producto": "Guayaba",
+    "foto": "guayaba",
+    "estado": "directa"
+  },
+  {
+    "producto": "Toronja rosa",
+    "foto": "toronja",
+    "estado": "directa"
+  },
+  {
+    "producto": "Limón amarillo",
+    "foto": "limon-amarillo",
+    "estado": "directa"
+  },
+  {
+    "producto": "Coco",
+    "foto": "coco",
+    "estado": "directa"
+  },
+  {
+    "producto": "Ciruela roja",
+    "foto": "ciruela",
+    "estado": "directa"
+  },
+  {
+    "producto": "Ciruela negra",
+    "foto": "ciruela",
+    "estado": "directa"
+  },
+  {
+    "producto": "Nectarina",
+    "foto": "durazno",
+    "estado": "representativa"
+  },
+  {
+    "producto": "Granada",
+    "foto": null,
+    "estado": "pendiente"
+  },
+  {
+    "producto": "Higo",
+    "foto": null,
+    "estado": "pendiente"
+  },
+  {
+    "producto": "Tuna verde",
+    "foto": null,
+    "estado": "pendiente"
+  },
+  {
+    "producto": "Tuna roja",
+    "foto": null,
+    "estado": "pendiente"
+  },
+  {
+    "producto": "Pitahaya",
+    "foto": null,
+    "estado": "pendiente"
+  },
+  {
+    "producto": "Maracuyá",
+    "foto": null,
+    "estado": "pendiente"
+  },
+  {
+    "producto": "Arándano",
+    "foto": "uva",
+    "estado": "representativa"
+  },
+  {
+    "producto": "Frambuesa",
+    "foto": "fresa",
+    "estado": "representativa"
+  },
+  {
+    "producto": "Zarzamora",
+    "foto": "uva",
+    "estado": "representativa"
+  },
+  {
+    "producto": "Tamarindo",
+    "foto": null,
+    "estado": "pendiente"
+  },
+  {
+    "producto": "Tejocote",
+    "foto": null,
+    "estado": "pendiente"
+  },
+  {
+    "producto": "Plátano macho",
+    "foto": "platano",
+    "estado": "directa"
+  },
+  {
+    "producto": "Plátano dominico",
+    "foto": "platano",
+    "estado": "directa"
+  },
+  {
+    "producto": "Manzana Golden",
+    "foto": "manzana-roja",
+    "estado": "directa"
+  },
+  {
+    "producto": "Manzana Gala",
+    "foto": "manzana-roja",
+    "estado": "directa"
+  },
+  {
+    "producto": "Manzana Fuji",
+    "foto": "manzana-roja",
+    "estado": "directa"
+  },
+  {
+    "producto": "Mango Ataulfo",
+    "foto": "mango",
+    "estado": "directa"
+  },
+  {
+    "producto": "Mango Petacón",
+    "foto": "mango",
+    "estado": "directa"
+  },
+  {
+    "producto": "Uva verde",
+    "foto": "uva",
+    "estado": "directa"
+  },
+  {
+    "producto": "Uva roja",
+    "foto": "uva",
+    "estado": "directa"
+  },
+  {
+    "producto": "Pera Bartlett",
+    "foto": "pera",
+    "estado": "directa"
+  },
+  {
+    "producto": "Melón chino",
+    "foto": "melon",
+    "estado": "directa"
+  },
+  {
+    "producto": "Mandarina clementina",
+    "foto": "mandarina",
+    "estado": "directa"
+  },
+  {
+    "producto": "Naranja Valencia",
+    "foto": "naranja",
+    "estado": "directa"
+  },
+  {
+    "producto": "Lima",
+    "foto": "limon",
+    "estado": "directa"
+  },
+  {
+    "producto": "Calabacita",
+    "foto": null,
+    "estado": "pendiente"
+  },
+  {
+    "producto": "Chayote",
+    "foto": null,
+    "estado": "pendiente"
+  },
+  {
+    "producto": "Betabel",
+    "foto": null,
+    "estado": "pendiente"
+  },
+  {
+    "producto": "Camote",
+    "foto": null,
+    "estado": "pendiente"
+  },
+  {
+    "producto": "Jícama",
+    "foto": null,
+    "estado": "pendiente"
+  },
+  {
+    "producto": "Rábano",
+    "foto": null,
+    "estado": "pendiente"
+  },
+  {
+    "producto": "Coliflor",
+    "foto": null,
+    "estado": "pendiente"
+  },
+  {
+    "producto": "Apio",
+    "foto": null,
+    "estado": "pendiente"
+  },
+  {
+    "producto": "Espinaca",
+    "foto": "pina",
+    "estado": "directa"
+  },
+  {
+    "producto": "Nopal limpio",
+    "foto": null,
+    "estado": "pendiente"
+  },
+  {
+    "producto": "Champiñón",
+    "foto": null,
+    "estado": "pendiente"
+  },
+  {
+    "producto": "Hongo portobello",
+    "foto": null,
+    "estado": "pendiente"
+  },
+  {
+    "producto": "Tomate verde",
+    "foto": "jitomate",
+    "estado": "representativa"
+  },
+  {
+    "producto": "Jitomate bola",
+    "foto": "jitomate",
+    "estado": "directa"
+  },
+  {
+    "producto": "Lechuga orejona",
+    "foto": null,
+    "estado": "pendiente"
+  },
+  {
+    "producto": "Lechuga italiana",
+    "foto": null,
+    "estado": "pendiente"
+  },
+  {
+    "producto": "Pimiento rojo",
+    "foto": null,
+    "estado": "pendiente"
+  },
+  {
+    "producto": "Pimiento amarillo",
+    "foto": null,
+    "estado": "pendiente"
+  },
+  {
+    "producto": "Col morada",
+    "foto": null,
+    "estado": "pendiente"
+  },
+  {
+    "producto": "Epazote",
+    "foto": null,
+    "estado": "pendiente"
+  },
+  {
+    "producto": "Romero",
+    "foto": null,
+    "estado": "pendiente"
+  },
+  {
+    "producto": "Tomillo",
+    "foto": null,
+    "estado": "pendiente"
+  },
+  {
+    "producto": "Albahaca",
+    "foto": null,
+    "estado": "pendiente"
+  },
+  {
+    "producto": "Orégano fresco",
+    "foto": null,
+    "estado": "pendiente"
+  }
+]
