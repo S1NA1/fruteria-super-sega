@@ -107,3 +107,7 @@ WhatsApp: [476 232 80 60](https://wa.me/524762328060). Dirección: Blvd. Emilian
 ## Fotografías del catálogo
 
 Los 104 productos tienen fotografías reales de referencia; algunas variedades comparten una foto de la misma familia. Se usan 81 imágenes verificadas de Wikimedia Commons. [Créditos de las fotografías](https://fruteria-super-sega.vercel.app/fotos.html). La foto de chile puya es representativa de chiles secos, no una identificación exacta de esa variedad.
+
+## Recuperar una base MySQL nueva
+
+La base anterior dejó de estar disponible. Crea una base MySQL persistente accesible desde Vercel y configura sus credenciales en `.env` privado. Ejecuta `npm run db:setup` y después `npm run db:restore`. El segundo comando solo actúa si la tabla de productos está vacía; restaura 104 productos, 4 categorías y el contacto comercial desde los respaldos versionados. Luego actualiza los secretos `DB_*` del proyecto en Vercel y publica manualmente. La contraseña inicial del administrador sigue en el archivo privado local; no se sube a GitHub.

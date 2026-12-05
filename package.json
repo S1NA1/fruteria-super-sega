@@ -12,7 +12,8 @@
     "check": "node --check src/app.js && node --check src/db.js && node --check src/validation.js && node --check public/app.js",
     "test": "node --test test/*.test.js",
     "db:setup": "node --env-file=.env scripts/setup-db.js",
-    "test:integration": "node --env-file=.env --test test/mysql.integration.js"
+    "test:integration": "node --env-file=.env --test test/mysql.integration.js",
+    "db:restore": "node --env-file=.env scripts/restore-catalog.js"
   },
   "dependencies": {
     "express": "^5.1.0",
