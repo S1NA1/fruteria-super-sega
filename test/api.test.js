@@ -25,6 +25,7 @@ test('API bloquea escrituras anónimas y de otro origen; páginas disponibles',a
   const body=JSON.stringify(valid);
   assert.equal((await fetch(base+'/api/productos',{method:'POST',headers:{'Content-Type':'application/json',Origin:base},body})).status,401);
   assert.equal((await fetch(base+'/api/productos',{method:'POST',headers:{'Content-Type':'application/json',Origin:'https://otro.test'},body})).status,403);
+  const catalog=await (await fetch(base+'/api/catalogo')).json();assert.equal(catalog.products.length,104);assert.equal(catalog.offline,true);
   assert.equal((await fetch(base+'/api/auth/session')).status,401);
   assert.equal((await fetch(base+'/api/no-existe')).status,404);
  }finally{server.closeAllConnections();await new Promise(resolve=>server.close(resolve));}

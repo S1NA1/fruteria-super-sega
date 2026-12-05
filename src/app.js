@@ -1,5 +1,6 @@
 import express from 'express';
 import {fileURLToPath} from 'node:url';
+import {readFile} from 'node:fs/promises';
 import {createHash,randomBytes,randomUUID} from 'node:crypto';
 import {database} from './db.js';
 import {verifyPassword} from './password.js';
@@ -39,13 +40,28 @@ async function authenticated(req,_res,next) {
  next();
 }
 app.get('/api/health',async(_req,res)=>{await database().query('SELECT 1');res.json({status:'ok',application:'Frutería Super SEGA',database:'mysql',stage:2});});
+async function backupCatalog() {
+ const [base,more,business]=await Promise.all([
+  readFile(new URL('../database/catalogo-inicial.json',import.meta.url),'utf8'),
+  readFile(new URL('../database/ampliacion-70.json',import.meta.url),'utf8'),
+  readFile(new URL('../database/negocio.json',import.meta.url),'utf8')]);
+ const products=[...JSON.parse(base),...JSON.parse(more)];
+ const names=[...new Set(products.map(p=>p.category))].sort((a,b)=>a.localeCompare(b,'es'));
+ const categories=names.map((name,i)=>({id:i+1,name,description:''}));
+ return {preview:false,offline:true,categories,products:products.map((p,i)=>({id:i+1,name:p.name,categoryId:categories.find(c=>c.name===p.category).id,unit:p.unit,price:p.price,offerPrice:p.offerPrice,available:p.available,image:p.image,description:p.description,priceConfirmed:false})),business:JSON.parse(business)};
+}
 app.get('/api/catalogo',async(_req,res)=>{
- const db=database();
- const [[categories],[products],[business]]=await Promise.all([
-  db.query('SELECT id,name,description FROM sega_categories ORDER BY name'),
-  db.query('SELECT id,name,category_id AS categoryId,unit,price,offer_price AS offerPrice,available,price_confirmed AS priceConfirmed,image,description,updated_at AS updatedAt FROM sega_products ORDER BY id'),
-  db.query('SELECT name,whatsapp,address,hours,updated_at AS updatedAt FROM sega_business WHERE id=1')]);
- res.json({preview:false,categories,products:products.map(p=>({...p,available:Boolean(p.available),priceConfirmed:Boolean(p.priceConfirmed)})),business:business[0]||{name:'Frutería Super SEGA',whatsapp:'',address:'',hours:''}});
+ try {
+  const db=database();
+  const [[categories],[products],[business]]=await Promise.all([
+   db.query('SELECT id,name,description FROM sega_categories ORDER BY name'),
+   db.query('SELECT id,name,category_id AS categoryId,unit,price,offer_price AS offerPrice,available,price_confirmed AS priceConfirmed,image,description,updated_at AS updatedAt FROM sega_products ORDER BY id'),
+   db.query('SELECT name,whatsapp,address,hours,updated_at AS updatedAt FROM sega_business WHERE id=1')]);
+  res.json({preview:false,offline:false,categories,products:products.map(p=>({...p,available:Boolean(p.available),priceConfirmed:Boolean(p.priceConfirmed)})),business:business[0]||{name:'Frutería Super SEGA',whatsapp:'',address:'',hours:''}});
+ }catch(error){
+  console.error('CATALOG_DB_UNAVAILABLE',error.code||error.name);
+  res.set('X-Catalog-Mode','backup').json(await backupCatalog());
+ }
 });
 app.post('/api/auth/login',async(req,res)=>{
  const username=validate.text(req.body?.username,60,'Usuario',true).toLowerCase();
